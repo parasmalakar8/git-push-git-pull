@@ -10,3 +10,6 @@ resource "aws_instance" "example" {
       Name = "ExampleInstance"
     }
 }
+tag = {
+    Name = "testing"
+}
