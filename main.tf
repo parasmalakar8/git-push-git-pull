@@ -13,3 +13,15 @@ resource "aws_instance" "example" {
 tag = {
     Name = "testing"
 }
+
+security_group {
+    name        = "example-sg"
+    description = "Example security group"
+  
+    ingress {
+      from_port   = 22
+      to_port     = 22
+      protocol    = "tcp"
+      cidr_blocks = ["0.0.0.0/0"]
+    }
+}
