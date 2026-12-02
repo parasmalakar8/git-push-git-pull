@@ -1,0 +1,11 @@
+name: Mera Pehla Check
+on:
+  push:
+    branches: [ main ]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Mera code main me aa gaya!"
+      - run: ls
