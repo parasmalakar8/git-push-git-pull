@@ -25,6 +25,7 @@ security_group {
       cidr_blocks = ["0.0.0.0/0"]
     }
 }
+<<<<<<< HEAD
 resource "aws_security_group" "example" {
     name        = "example-sg"
     description = "Example security group"
@@ -34,3 +35,5 @@ resource "aws_security_group" "example" {
       to_port     = 22
       protocol    = "tcp"
       cidr_blocks = ["
+=======
+>>>>>>> testing
