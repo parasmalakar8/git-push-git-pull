@@ -2,3 +2,4 @@ secret.txt
 .terraform/
 *.tfstate
 .env
+terraform.tfstate
